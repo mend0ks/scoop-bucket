@@ -1,12 +1,12 @@
 {
-    "version": "0.15.0",
+    "version": "0.16.0",
     "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml",
     "homepage": "https://github.com/nyosegawa/speech.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nyosegawa/speech.cpp/releases/download/v0.15.0/speech-0.15.0-windows-x64-vulkan.zip",
-            "hash": "4322a98d96471169854b02666b4fe6443a7af09fca818fbb4a37425cd47947ed"
+            "url": "https://github.com/nyosegawa/speech.cpp/releases/download/v0.16.0/speech-0.16.0-windows-x64-vulkan.zip",
+            "hash": "b659f3cefd35909c14749cb8f7fff4c75550dd4bd510e0954d0b8393412e6e03"
         }
     },
     "bin": "speech.exe",
