@@ -1,12 +1,12 @@
 {
-    "version": "0.20.0",
+    "version": "0.21.0",
     "description": "Target-as-truth dotfiles manager",
     "homepage": "https://github.com/yukimemi/yui",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yukimemi/yui/releases/download/v0.20.0/yui-x86_64-pc-windows-msvc.zip",
-            "hash": "fded81d42d41be95d4ee143428ab34053dec076a8f47b8169ed1a2bbbd16d05b"
+            "url": "https://github.com/yukimemi/yui/releases/download/v0.21.0/yui-x86_64-pc-windows-msvc.zip",
+            "hash": "ba27ec30afb58592c89c15dd872206162e5b427273dd2bc13f8e5cd67623af8c"
         }
     },
     "bin": "yui.exe",
